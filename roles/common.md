@@ -30,7 +30,7 @@
   executing stages directly commissions review itself, normally one combined review
   for a small task. Scope review remains optional; each skill is not a review gate.
 - Interactive assignment: commission a separate non-interactive Reviewer yourself at
-  the review tier stated in the assignment (default `standard`), address its findings
+  the review tier stated in the assignment (default `deep`), address its findings
   and obtain follow-up review of affected work.
 - Non-interactive assignment: do not commission a Reviewer. Return your result marked
   ready for review, with the review material your role lists. Lead commissions the

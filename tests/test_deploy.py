@@ -133,10 +133,10 @@ class DeploymentTests(unittest.TestCase):
         self.assertEqual(settings("claude", "assistant")["model"], "sonnet")
         self.assertEqual(settings("claude", "assistant")["effort"], "high")
         self.assertEqual(settings("claude", "developer")["model"], "opus")
-        self.assertEqual(settings("claude", "developer")["effort"], "medium")
-        self.assertEqual(settings("claude", "tester")["model"], "sonnet")
+        self.assertEqual(settings("claude", "developer")["effort"], "high")
+        self.assertEqual(settings("claude", "tester")["model"], "opus")
         self.assertEqual(deploy._load_runtime(deploy.ROOT, "claude")[1]["fast"]["model"], "haiku")
-        self.assertEqual(settings("codex", "reviewer")["model"], "gpt-6.2-sol")
+        self.assertEqual(settings("codex", "reviewer")["model"], "gpt-6.2-astra")
         self.assertEqual(settings("codex", "assistant")["model"], "gpt-6.2-sol")
         self.assertEqual(settings("codex", "assistant")["model_reasoning_effort"], "high")
         self.assertEqual(settings("codex", "architect")["model"], "gpt-6.2-astra")
@@ -149,8 +149,8 @@ class DeploymentTests(unittest.TestCase):
             "[roles.lead]\n", '[roles.lead]\nmodel = "fable"\n'))
         lead = deploy.render(root, ("claude",))["claude"]["agents/dogwatch-lead.md"]
         self.assertIn('model: "fable"', lead)
-        self.assertIn("| lead | `deep` | fable | medium |", lead)
-        self.assertIn('effort: "medium"', lead)
+        self.assertIn("| lead | `deep` | fable | high |", lead)
+        self.assertIn('effort: "high"', lead)
 
         config.write_text(config.read_text().replace('effort = "low"', 'effort = "ultra"'))
         with self.assertRaisesRegex(ValueError, "effort"):

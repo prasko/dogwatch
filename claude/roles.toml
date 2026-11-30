@@ -12,7 +12,7 @@ effort = "high"
 
 [tiers.deep]
 model = "opus"
-effort = "medium"
+effort = "high"
 
 [tiers.special]
 model = "fable"

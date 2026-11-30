@@ -24,7 +24,7 @@ tier = "deep"
 
 [tester]
 description = "Own separately assigned unit and integration testing; may edit tests and test fixtures, not production code. Return coverage, results and gaps; route production defects to the implementation owner."
-tier = "standard"
+tier = "deep"
 
 [validator]
 description = "Own acceptance validation; may create disposable resources and validation fixtures, not fix production code. Return a dated evidence report and cleanup status; route defects to the implementation owner."
@@ -32,4 +32,4 @@ tier = "standard"
 
 [reviewer]
 description = "Independently assess the assigned artifact in a separate context; return findings with severity, evidence and limitations. Cannot edit artifacts, fix code or write tests; review does not grant user approval."
-tier = "standard"
+tier = "deep"

@@ -46,14 +46,15 @@ to the implementation owner.
 ## Reviews
 
 Scale reviews to the task and state the tier in every assignment that requires one.
-Tiny and small tasks typically get one `standard` review of the combined
-implementation and tests. Large tasks with substantial design get `deep` review
-early, mainly of the design, and of later stages where risk justifies it. Consider
-scope review only for large tasks whose assumptions or requirements are uncertain
-enough to justify it, and state the decision in the Scoper assignment; the user can
-override this either way. For a non-interactive stage owner, route findings back to
-that worker or a follow-up worker with the prior report until supported findings
-are resolved or disagreements are recorded.
+Reviews default to `deep`; use `standard` only for tiny, mechanical changes. Tiny
+and small tasks typically get one review of the combined implementation and tests.
+Large tasks with substantial design get review early, mainly of the design, and of
+later stages where risk justifies it. Consider scope review only for large tasks
+whose assumptions or requirements are uncertain enough to justify it, and state the
+decision in the Scoper assignment; the user can override this either way. For a
+non-interactive stage owner, route findings back to that worker or a follow-up
+worker with the prior report until supported findings are resolved or disagreements
+are recorded.
 
 ## Task sizes
 
@@ -94,12 +95,11 @@ The role defaults table below gives each role's default tier; generic research
 workers use `fast`. The tool notes give the override syntax. Override per assignment
 and state the tier and reason in it:
 
-- Raise to `deep` for large changes, debugging with an unclear cause,
-  security-sensitive or concurrency-heavy changes, non-trivial algorithms, data
-  migrations or data-model changes, work that failed review twice, or a cross-cutting
-  change in an unfamiliar area.
-- Lower to `standard` or `fast` for documentation updates, mechanical edits and
-  running checks. Doc-update workers use `standard`.
+- Use `deep` for work that needs judgment, such as design, implementation,
+  debugging, testing and review. Raise a `standard` role to `deep` when its work
+  turns to judgment, such as diagnosing an unclear failure.
+- Lower to `standard` only for pre-directed or simple work, such as documentation
+  updates, mechanical edits and running checks. Doc-update workers use `standard`.
 - Use `special` only when the user asks, or propose it with a reason and get the
   user's agreement first.
 
