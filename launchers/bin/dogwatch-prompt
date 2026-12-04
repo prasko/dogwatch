@@ -1,0 +1,3 @@
+#!/bin/sh
+# Managed by dogwatch: Herdr agent launcher.
+exec python3 "$(dirname -- "$0")/../prompt.py" "$@"

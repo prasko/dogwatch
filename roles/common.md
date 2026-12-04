@@ -64,7 +64,9 @@
 - Include conclusions, evidence, artifact paths, decisions and open questions in
   checkpoint reports.
   - When given a Herdr return address, send the reply with
-    `herdr agent prompt <caller> "<summary>"` without `--wait`.
+    `dogwatch-prompt <caller> "<summary>"`. It holds the message while the user
+    has that pane focused; a held message is delivered later, so do not resend it.
+    If the command is missing, use `herdr agent prompt` without `--wait`.
   - Without a return channel, give the user an explicit handoff.
 
 ## Cleanup

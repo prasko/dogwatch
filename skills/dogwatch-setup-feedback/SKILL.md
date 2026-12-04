@@ -41,8 +41,8 @@ The receiver handles feedback and reports directly to Matija in its own conversa
 do not request a reply or acknowledgement. Related observations can travel together,
 but preserve their distinct authorization and context.
 
-Submit through `herdr agent prompt <target> <message>` without `--wait`, using safe
-shell quoting that preserves the message literally. Do not interpret user text as
+Submit through `dogwatch-prompt <target> <message>` (if missing, `herdr agent prompt`
+without `--wait`), using safe shell quoting that preserves the message literally. Do not interpret user text as
 shell code. Follow the Herdr skill if the recipient is blocked or delivery fails;
 do not answer its approval prompts or blindly retry an uncertain submission.
 

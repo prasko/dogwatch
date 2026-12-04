@@ -70,6 +70,10 @@ outside Herdr, your normal commands keep working. Real binaries are found on PAT
 so Homebrew, native and npm installations need no hardcoded paths. Shell aliases
 or functions named `codex` or `claude` take precedence; remove those conflicts.
 
+The launchers also put `dogwatch-prompt` on PATH, which agents use to message each
+other. If you have the target pane focused, it holds the message, shows a toast and
+submits it once you switch away, so it never joins a draft you are typing.
+
 Each launch allows the current `HERDR_SOCKET_PATH`. Codex uses the `dogwatch` permission
 profile extending `:workspace` and runs interactive sessions with `--no-daemon`;
 Claude gets a shell-sandbox settings override. **Socket access lets agents control
